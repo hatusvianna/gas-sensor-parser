@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""
+Anesthetic Gas Sensor Log Parser - Usage Guide
+"""
+
+"""
+OVERVIEW
+========
+This script parses hex-formatted log data from an anesthetic gas analyzer sensor
+(Phasein/Masimo compatible) and interprets it according to the RS232 protocol.
+
+FEATURES
+========
+✓ Frame parsing and validation (21-byte frames)
+✓ Checksum verification
+✓ Status byte interpretation (8 alarm/status flags)
+✓ Waveform data extraction (CO2, N2O, AA1, AA2, O2 concentrations)
+✓ Slow data parsing (10 different data types based on frame ID)
+✓ Sensor register interpretation (mode, error, adapter, data valid flags)
+✓ Configuration and service data extraction
+
+USAGE
+=====
+python3 parse_sensor_log.py <log_file>
+
+Example:
+  python3 parse_sensor_log.py log.txt
+
+OUTPUT FORMAT
+=============
+Each frame displays:
+- Frame ID (0-9, cycles every 500ms)
+- Status flags (breath detection, apnea, alarms, etc.)
+- Waveform data (current gas concentrations)
+- Slow data (varies based on frame ID):
+  ID 0x00: Inspiration concentrations
+  ID 0x01: Expiration concentrations  
+  ID 0x02: Momentary concentrations
+  ID 0x03: General values (respiratory rate, pressure, agent type)
+  ID 0x04: Sensor registers (mode, errors, adapter status)
+  ID 0x05: Configuration data (fitted options, hardware/software versions)
+  ID 0x06: Service data (serial number, calibration status)
+  ID 0x07-0x09: Reserved
+
+DATA INTERPRETATION NOTES
+=========================
+
+Status Flags:
+- BREATH_DETECTED: Indicates the sensor detected a breath
+- APNEA: No breath detected within selected time threshold
+- O2_LOW: O2 sensor sensitivity degrading (replacement soon)
+- REPLACE_O2_SENSOR: O2 sensor needs replacement
+- CHECK_ADAPTER: Issue with sensor adapter
+- ACCURACY_OUT_OF_RANGE: At least one gas measurement out of range
+- SENSOR_ERROR: Hardware/software sensor error
+- O2_CALIBRATION_REQUIRED: Room air calibration needed
+
+Gas Concentrations:
+- Values are displayed as percentages
+- A value of 255 (0xFF) indicates "No data" and displays as "N/A"
+- Waveform data represents current measurement values
+- Inspiration/expiration values updated every breath
+- Momentary values updated every frame (50ms)
+
+Sensor Registers:
+- Mode: SELF_TEST, SLEEP, MEASUREMENT, or DEMO
+- Error: Software/hardware errors, motor issues, calibration loss
+- Adapter: IR signal issues, O2 port clogging
+- Data Valid: Indicates which measurements are within accuracy range
+
+CHECKSUM
+========
+The parser verifies the frame checksum automatically.
+Checksum = two's complement of sum of all bytes except FLAG1, FLAG2, and CHK
+
+If checksum validation fails, a warning is displayed but parsing continues.
+
+PROTOCOL DETAILS
+================
+Serial port configuration:
+- Baud rate: 9600
+- Data bits: 8
+- Parity: None
+- Stop bits: 1
+
+Frame structure (21 bytes total):
+[FLAG1] [FLAG2] [ID] [STS] [Waveform-10] [SlowData-6] [CHK]
+  0xAA    0x55   1B   1B      10 bytes       6 bytes    1B
+
+Timing:
+- One frame transmitted every 50ms
+- Frame ID cycles 0-9 (500ms loop)
+- Slow data updated at 2 Hz (every 500ms)
+"""

@@ -1,0 +1,3038 @@
+================================================================================
+Anesthetic Gas Sensor Log Parser
+================================================================================
+
+Frame 1 (Line 1):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 2 (Line 2):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 3 (Line 3):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 4 (Line 4):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.3kPa
+
+Frame 5 (Line 5):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 6 (Line 6):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 7 (Line 7):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 8 (Line 8):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 9 (Line 9):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 10 (Line 10):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 11 (Line 11):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 12 (Line 12):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 13 (Line 13):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 14 (Line 14):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.3kPa
+
+Frame 15 (Line 15):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 16 (Line 16):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 17 (Line 17):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 18 (Line 18):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 19 (Line 19):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 20 (Line 20):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 21 (Line 21):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 22 (Line 22):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 23 (Line 23):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 24 (Line 24):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 25 (Line 25):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 26 (Line 26):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 27 (Line 27):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 28 (Line 28):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 29 (Line 29):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 30 (Line 30):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 31 (Line 31):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 32 (Line 32):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 33 (Line 33):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 34 (Line 34):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 35 (Line 35):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 36 (Line 36):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 37 (Line 37):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 38 (Line 38):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 39 (Line 39):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 40 (Line 40):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 41 (Line 41):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 42 (Line 42):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 43 (Line 43):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 44 (Line 44):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 45 (Line 45):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 46 (Line 46):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 47 (Line 47):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 48 (Line 48):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 49 (Line 49):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 50 (Line 50):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 51 (Line 51):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 52 (Line 52):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 53 (Line 53):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 54 (Line 54):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 55 (Line 55):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 56 (Line 56):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 57 (Line 57):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 58 (Line 58):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 59 (Line 59):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 60 (Line 60):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 61 (Line 61):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 62 (Line 62):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 63 (Line 63):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 64 (Line 64):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 65 (Line 65):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 66 (Line 66):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 67 (Line 67):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 68 (Line 68):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 69 (Line 69):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 70 (Line 70):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 71 (Line 71):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 72 (Line 72):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 73 (Line 73):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 74 (Line 74):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 75 (Line 75):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 76 (Line 76):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 77 (Line 77):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 78 (Line 78):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 79 (Line 79):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 80 (Line 80):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 81 (Line 81):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 82 (Line 82):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 83 (Line 83):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 84 (Line 84):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 85 (Line 85):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 86 (Line 86):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 87 (Line 87):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 88 (Line 88):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 89 (Line 89):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 90 (Line 90):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 91 (Line 91):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 92 (Line 92):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 93 (Line 93):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 94 (Line 94):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 95 (Line 95):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 96 (Line 96):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 97 (Line 97):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 98 (Line 98):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 99 (Line 99):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 100 (Line 100):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 101 (Line 101):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 102 (Line 102):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 103 (Line 103):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 104 (Line 104):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 105 (Line 105):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 106 (Line 106):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 107 (Line 107):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 108 (Line 108):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 109 (Line 109):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 110 (Line 110):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 111 (Line 111):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 112 (Line 112):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 113 (Line 113):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 114 (Line 114):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 115 (Line 115):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 116 (Line 116):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 117 (Line 117):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 118 (Line 118):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 119 (Line 119):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 120 (Line 120):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 121 (Line 121):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 122 (Line 122):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 123 (Line 123):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 124 (Line 124):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 125 (Line 125):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 126 (Line 126):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 127 (Line 127):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 128 (Line 128):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 129 (Line 129):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 130 (Line 130):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 131 (Line 131):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 132 (Line 132):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 133 (Line 133):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 134 (Line 134):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 135 (Line 135):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 136 (Line 136):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 137 (Line 137):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 138 (Line 138):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 139 (Line 139):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 140 (Line 140):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.00%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 141 (Line 141):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.02%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 142 (Line 142):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.04%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 143 (Line 143):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.06%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=1.0%, N2O_mom=0.0%, AX1_mom=0.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 144 (Line 144):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.08%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 145 (Line 145):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 146 (Line 146):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 147 (Line 147):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 148 (Line 148):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 149 (Line 149):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 150 (Line 150):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 151 (Line 151):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 152 (Line 152):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 153 (Line 153):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=1.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 154 (Line 154):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.15%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 155 (Line 155):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.13%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 156 (Line 156):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.11%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 157 (Line 157):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 158 (Line 158):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 159 (Line 159):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 160 (Line 160):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 161 (Line 161):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 162 (Line 162):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 163 (Line 163):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 164 (Line 164):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 165 (Line 165):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 166 (Line 166):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 167 (Line 167):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 168 (Line 168):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 169 (Line 169):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 170 (Line 170):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 171 (Line 171):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 172 (Line 172):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 173 (Line 173):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 174 (Line 174):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 175 (Line 175):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 176 (Line 176):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 177 (Line 177):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 178 (Line 178):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 179 (Line 179):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 180 (Line 180):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 181 (Line 181):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 182 (Line 182):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 183 (Line 183):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 184 (Line 184):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 185 (Line 185):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 186 (Line 186):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 187 (Line 187):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 188 (Line 188):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 189 (Line 189):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 190 (Line 190):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 191 (Line 191):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 192 (Line 192):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 193 (Line 193):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 194 (Line 194):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 195 (Line 195):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 196 (Line 196):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 197 (Line 197):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 198 (Line 198):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 199 (Line 199):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 200 (Line 200):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 201 (Line 201):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 202 (Line 202):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 203 (Line 203):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 204 (Line 204):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 205 (Line 205):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 206 (Line 206):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 207 (Line 207):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 208 (Line 208):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 209 (Line 209):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 210 (Line 210):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 211 (Line 211):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 212 (Line 212):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 213 (Line 213):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 214 (Line 214):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 215 (Line 215):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 216 (Line 216):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 217 (Line 217):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 218 (Line 218):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 219 (Line 219):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 220 (Line 220):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 221 (Line 221):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 222 (Line 222):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 223 (Line 223):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 224 (Line 224):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 225 (Line 225):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 226 (Line 226):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 227 (Line 227):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 228 (Line 228):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 229 (Line 229):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 230 (Line 230):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 231 (Line 231):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 232 (Line 232):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 233 (Line 233):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 234 (Line 234):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 235 (Line 235):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 236 (Line 236):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 237 (Line 237):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 238 (Line 238):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 239 (Line 239):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 240 (Line 240):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 241 (Line 241):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 242 (Line 242):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 243 (Line 243):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 244 (Line 244):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 245 (Line 245):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 246 (Line 246):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 247 (Line 247):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 248 (Line 248):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 249 (Line 249):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 250 (Line 250):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 251 (Line 251):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 252 (Line 252):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 253 (Line 253):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 254 (Line 254):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 255 (Line 255):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 256 (Line 256):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 257 (Line 257):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 258 (Line 258):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 259 (Line 259):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 260 (Line 260):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 261 (Line 261):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 262 (Line 262):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 263 (Line 263):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 264 (Line 264):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 265 (Line 265):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 266 (Line 266):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 267 (Line 267):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 268 (Line 268):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 269 (Line 269):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 270 (Line 270):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 271 (Line 271):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 272 (Line 272):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 273 (Line 273):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 274 (Line 274):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 275 (Line 275):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 276 (Line 276):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 277 (Line 277):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 278 (Line 278):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 279 (Line 279):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 280 (Line 280):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 281 (Line 281):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 282 (Line 282):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 283 (Line 283):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 284 (Line 284):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 285 (Line 285):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 286 (Line 286):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 287 (Line 287):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 288 (Line 288):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 289 (Line 289):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 290 (Line 290):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 291 (Line 291):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 292 (Line 292):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 293 (Line 293):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 294 (Line 294):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 295 (Line 295):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 296 (Line 296):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 297 (Line 297):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 298 (Line 298):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 299 (Line 299):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 300 (Line 300):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 301 (Line 301):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 302 (Line 302):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 303 (Line 303):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 304 (Line 304):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 305 (Line 305):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 306 (Line 306):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 307 (Line 307):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 308 (Line 308):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 309 (Line 309):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 310 (Line 310):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 311 (Line 311):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 312 (Line 312):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 313 (Line 313):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 314 (Line 314):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 315 (Line 315):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 316 (Line 316):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 317 (Line 317):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 318 (Line 318):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 319 (Line 319):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 320 (Line 320):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 321 (Line 321):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 322 (Line 322):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 323 (Line 323):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 324 (Line 324):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 325 (Line 325):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 326 (Line 326):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 327 (Line 327):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 328 (Line 328):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 329 (Line 329):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 330 (Line 330):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 331 (Line 331):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 332 (Line 332):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 333 (Line 333):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 334 (Line 334):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 335 (Line 335):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 336 (Line 336):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 337 (Line 337):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 338 (Line 338):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 339 (Line 339):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 340 (Line 340):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 341 (Line 341):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 342 (Line 342):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 343 (Line 343):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 344 (Line 344):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 345 (Line 345):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 346 (Line 346):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 347 (Line 347):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 348 (Line 348):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 349 (Line 349):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 350 (Line 350):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 351 (Line 351):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 352 (Line 352):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 353 (Line 353):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 354 (Line 354):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 355 (Line 355):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 356 (Line 356):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 357 (Line 357):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 358 (Line 358):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 359 (Line 359):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 360 (Line 360):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 361 (Line 361):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 362 (Line 362):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 363 (Line 363):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 364 (Line 364):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 365 (Line 365):
+FrameID=4 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 366 (Line 366):
+FrameID=5 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 367 (Line 367):
+FrameID=6 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 368 (Line 368):
+FrameID=7 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 369 (Line 369):
+FrameID=8 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 370 (Line 370):
+FrameID=9 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 371 (Line 371):
+FrameID=0 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 372 (Line 372):
+FrameID=1 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 373 (Line 373):
+FrameID=2 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 374 (Line 374):
+FrameID=3 Status=ACCURACY_OUT_OF_RANGE
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=0bpm, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 375 (Line 375):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 376 (Line 376):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 377 (Line 377):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 378 (Line 378):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 379 (Line 379):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 380 (Line 380):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 381 (Line 381):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 382 (Line 382):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 383 (Line 383):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 384 (Line 384):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 385 (Line 385):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 386 (Line 386):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 387 (Line 387):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 388 (Line 388):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 389 (Line 389):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 390 (Line 390):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 391 (Line 391):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 392 (Line 392):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 393 (Line 393):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 394 (Line 394):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 395 (Line 395):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 396 (Line 396):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 397 (Line 397):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 398 (Line 398):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 399 (Line 399):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 400 (Line 400):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 401 (Line 401):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 402 (Line 402):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 403 (Line 403):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 404 (Line 404):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 405 (Line 405):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 406 (Line 406):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 407 (Line 407):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 408 (Line 408):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 409 (Line 409):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 410 (Line 410):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 411 (Line 411):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 412 (Line 412):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 413 (Line 413):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 414 (Line 414):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 415 (Line 415):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 416 (Line 416):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 417 (Line 417):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 418 (Line 418):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 419 (Line 419):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 420 (Line 420):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 421 (Line 421):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 422 (Line 422):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 423 (Line 423):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 424 (Line 424):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 425 (Line 425):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 426 (Line 426):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 427 (Line 427):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 428 (Line 428):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 429 (Line 429):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 430 (Line 430):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 431 (Line 431):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 432 (Line 432):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 433 (Line 433):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 434 (Line 434):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 435 (Line 435):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 436 (Line 436):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 437 (Line 437):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 438 (Line 438):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 439 (Line 439):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 440 (Line 440):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 441 (Line 441):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 442 (Line 442):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 443 (Line 443):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 444 (Line 444):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 445 (Line 445):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 446 (Line 446):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 447 (Line 447):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 448 (Line 448):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 449 (Line 449):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 450 (Line 450):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 451 (Line 451):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 452 (Line 452):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 453 (Line 453):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 454 (Line 454):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 455 (Line 455):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 456 (Line 456):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 457 (Line 457):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 458 (Line 458):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 459 (Line 459):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 460 (Line 460):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 461 (Line 461):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 462 (Line 462):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 463 (Line 463):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 464 (Line 464):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 465 (Line 465):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 466 (Line 466):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 467 (Line 467):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 468 (Line 468):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 469 (Line 469):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 470 (Line 470):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 471 (Line 471):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 472 (Line 472):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 473 (Line 473):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 474 (Line 474):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 475 (Line 475):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 476 (Line 476):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 477 (Line 477):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 478 (Line 478):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 479 (Line 479):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 480 (Line 480):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 481 (Line 481):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 482 (Line 482):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 483 (Line 483):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 484 (Line 484):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 485 (Line 485):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 486 (Line 486):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 487 (Line 487):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 488 (Line 488):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 489 (Line 489):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 490 (Line 490):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 491 (Line 491):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 492 (Line 492):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 493 (Line 493):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 494 (Line 494):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 495 (Line 495):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 496 (Line 496):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 497 (Line 497):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 498 (Line 498):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 499 (Line 499):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 500 (Line 500):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 501 (Line 501):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 502 (Line 502):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 503 (Line 503):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 504 (Line 504):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 505 (Line 505):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 506 (Line 506):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 507 (Line 507):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 508 (Line 508):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 509 (Line 509):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 510 (Line 510):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 511 (Line 511):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 512 (Line 512):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 513 (Line 513):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 514 (Line 514):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 515 (Line 515):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 516 (Line 516):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 517 (Line 517):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 518 (Line 518):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 519 (Line 519):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 520 (Line 520):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 521 (Line 521):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 522 (Line 522):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 523 (Line 523):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 524 (Line 524):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 525 (Line 525):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 526 (Line 526):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 527 (Line 527):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 528 (Line 528):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 529 (Line 529):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 530 (Line 530):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 531 (Line 531):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 532 (Line 532):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 533 (Line 533):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 534 (Line 534):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 535 (Line 535):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 536 (Line 536):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 537 (Line 537):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 538 (Line 538):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 539 (Line 539):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 540 (Line 540):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 541 (Line 541):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 542 (Line 542):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 543 (Line 543):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 544 (Line 544):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 545 (Line 545):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 546 (Line 546):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 547 (Line 547):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 548 (Line 548):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 549 (Line 549):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 550 (Line 550):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 551 (Line 551):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 552 (Line 552):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 553 (Line 553):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 554 (Line 554):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 555 (Line 555):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 556 (Line 556):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 557 (Line 557):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 558 (Line 558):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 559 (Line 559):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 560 (Line 560):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 561 (Line 561):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 562 (Line 562):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 563 (Line 563):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 564 (Line 564):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 565 (Line 565):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 566 (Line 566):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 567 (Line 567):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 568 (Line 568):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 569 (Line 569):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 570 (Line 570):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 571 (Line 571):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 572 (Line 572):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 573 (Line 573):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 574 (Line 574):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 575 (Line 575):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 576 (Line 576):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 577 (Line 577):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 578 (Line 578):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 579 (Line 579):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 580 (Line 580):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 581 (Line 581):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 582 (Line 582):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 583 (Line 583):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 584 (Line 584):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 585 (Line 585):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 586 (Line 586):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 587 (Line 587):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 588 (Line 588):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 589 (Line 589):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 590 (Line 590):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 591 (Line 591):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 592 (Line 592):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 593 (Line 593):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 594 (Line 594):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 595 (Line 595):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 596 (Line 596):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+Frame 597 (Line 597):
+FrameID=6 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: S/N=0x0A8A, ZeroDisab=False, ZeroInProgress=False, SpanErr=False, SpanCalibInProgress=False
+
+Frame 598 (Line 598):
+FrameID=7 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 599 (Line 599):
+FrameID=8 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 600 (Line 600):
+FrameID=9 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: None
+
+Frame 601 (Line 601):
+FrameID=0 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_insp=0.0%, N2O_insp=0.0%, AX1_insp=0.0%, AX2_insp=N/A, O2_insp=N/A
+
+Frame 602 (Line 602):
+FrameID=1 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_exp=0.0%, N2O_exp=0.0%, AX1_exp=0.0%, AX2_exp=N/A, O2_exp=N/A
+
+Frame 603 (Line 603):
+FrameID=2 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: CO2_mom=0.0%, N2O_mom=0.0%, AX1_mom=1.0%, AX2_mom=N/A, O2_mom=N/A
+
+Frame 604 (Line 604):
+FrameID=3 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: RespRate=N/A, TimeSinceBrth=N/A, PrimaryAgent=SEVOFLURANE, SecondaryAgent=NO_AGENT, AtmPressure=101.0kPa
+
+Frame 605 (Line 605):
+FrameID=4 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: SensorMode=Mode=MEASUREMENT, SensorError=OK, AdapterStatus=OK, DataValid=OK
+
+Frame 606 (Line 606):
+FrameID=5 Status=OK
+  Waveform: CO2=0.00%, N2O=0.00%, AA1=0.10%, AA2=0.00%, O2=16.00%
+  SlowData: Fitted=CO2,N2O,HAL,ENF,ISO,SEV,DES, HWRev=0x2926, SWRev=0x0149, IDCfg=True, CommProtoRev=10
+
+================================================================================
+Total frames parsed: 606
+Errors: 0
+================================================================================
